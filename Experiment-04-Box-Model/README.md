@@ -1,6 +1,14 @@
 # Experiment 4 — Box Model, Typography & Backgrounds
 
-> **Note:** Source code files for Experiment 4 were not included locally and can be added to a `code/` folder here later.
+## Code
+
+- [`index.html`](./code/index.html)
+- [`style.css`](./code/style.css)
+- [`tanmay-avatar.png`](./code/tanmay-avatar.png)
+
+## Notes
+
+- [`NOTES.md`](./NOTES.md) — Viva questions, answers, and observations
 
 ## Output
 
