@@ -9,7 +9,7 @@
 
 ## Notes
 
-- [`NOTES.md`](./NOTES.md) — Viva questions, answers, and observations
+- [`viva.md`](./viva.md) — Viva questions, answers, and observations
 
 ## Output
 
