@@ -1,10 +1,16 @@
 # Experiment 10 (Practical 7) — Public REST APIs (PokeAPI & Open-Meteo) (Viva Notes)
 **Student:** Tanmay Gupta | **Project:** Tanmay PokeDex & Weather API
 
-## JSON Fields & Parallel Timing Notes
+## Step 0: JSON Fields & Endpoint Inspection
 - **PokeAPI fields used:** `name`, `id`, `types[].type.name`, `sprites.other["official-artwork"].front_default`, `sprites.front_default`, and `stats[]` (`stat.name`, `base_stat`).
 - **Open-Meteo fields used:** Geocoding (`results[0].latitude`, `longitude`, `name`, `country`) and Forecast (`current.temperature_2m`, `wind_speed_10m`, `weather_code`, `daily.time`, `temperature_2m_max`, `temperature_2m_min`).
-- **Parallel vs. Sequential Fetching:** Fetching 12 Pokémon details sequentially with a `for...of` `await` loop waits for each round-trip to finish before starting the next (~1.5–2.5s total). Using `Promise.all()` fires all 12 requests concurrently so total load time equals roughly the single slowest request (~200–400ms).
+- **Observed HTTP responses (live check):**
+  - `pokeapi.co/api/v2/pokemon/pikachu` — Status `200`, Size `350,806 B` (~`343 KB`), Time `~0.62 s`
+  - `geocoding-api.open-meteo.com/v1/search?name=Jaipur&count=1` — Status `200`, Size `378 B`, Time `~0.94 s`
+  - `api.open-meteo.com/v1/forecast?latitude=26.92&longitude=75.79&...` — Status `200`, Size `412 B`, Time `~1.07 s`
+
+## Parallel vs. Sequential Fetching
+Fetching 12 Pokémon details sequentially with a `for...of` `await` loop waits for each round-trip to finish before starting the next (~1.5–2.5s total). Using `Promise.all()` fires all 12 requests concurrently so total load time equals roughly the single slowest request (~200–400ms).
 
 ## Viva Questions & Answers
 
