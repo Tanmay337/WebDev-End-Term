@@ -6,9 +6,9 @@ Web Development End Term lab practical assignments (Experiments 1–12). Each as
 
 | Experiment | Assignment | Code | Notes | Output |
 | --- | --- | --- | --- | --- |
-| Experiment 1 | [Git & GitHub Workflow](./Experiment-01-Git-GitHub/) | [`code/`](./Experiment-01-Git-GitHub/code/) | [`viva.md`](./Experiment-01-Git-GitHub/viva.md) | [output.png](./Experiment-01-Git-GitHub/output.png) |
-| Experiment 2 | [Semantic HTML5 Resume](./Experiment-02-HTML-Resume/) | [`code/`](./Experiment-02-HTML-Resume/code/) | [`viva.md`](./Experiment-02-HTML-Resume/viva.md) | [output.png](./Experiment-02-HTML-Resume/output.png) |
-| Experiment 3 | [HTML5 Registration Form & Validation](./Experiment-03-HTML-Form/) | [`code/`](./Experiment-03-HTML-Form/code/) | [`viva.md`](./Experiment-03-HTML-Form/viva.md) | [output.png](./Experiment-03-HTML-Form/output.png) |
+| Experiment 1 | [Git & GitHub Workflow](./Experiment-01-Git-GitHub/) | [`code/`](./Experiment-01-Git-GitHub/code/) | — | [output.png](./Experiment-01-Git-GitHub/output.png) |
+| Experiment 2 | [Semantic HTML5 Resume](./Experiment-02-HTML-Resume/) | [`code/`](./Experiment-02-HTML-Resume/code/) | — | [output.png](./Experiment-02-HTML-Resume/output.png) |
+| Experiment 3 | [HTML5 Registration Form & Validation](./Experiment-03-HTML-Form/) | [`code/`](./Experiment-03-HTML-Form/code/) | — | [output.png](./Experiment-03-HTML-Form/output.png) |
 | Experiment 4 | [Box Model, Typography & Backgrounds](./Experiment-04-Box-Model/) | [`code/`](./Experiment-04-Box-Model/code/) | [`viva.md`](./Experiment-04-Box-Model/viva.md) | [output.png](./Experiment-04-Box-Model/output.png) |
 | Experiment 5 | [Responsive Flexbox Landing Page & Gallery](./Experiment-05-Flexbox/) | [`code/`](./Experiment-05-Flexbox/code/) | [`viva.md`](./Experiment-05-Flexbox/viva.md) | [output.png](./Experiment-05-Flexbox/output.png) |
 | Experiment 6 | [CSS Grid Admin Dashboard & Photo Gallery](./Experiment-06-Grid/) | [`code/`](./Experiment-06-Grid/code/) | [`viva.md`](./Experiment-06-Grid/viva.md) | [output.png](./Experiment-06-Grid/output.png) |

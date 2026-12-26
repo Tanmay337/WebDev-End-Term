@@ -5,9 +5,6 @@
 - [`git-commands.txt`](./code/git-commands.txt)
 - [`index.html`](./code/index.html)
 
-## Notes
-
-- [`viva.md`](./viva.md) — Viva questions, answers, and observations
 
 ## Output
 

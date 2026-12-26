@@ -5,9 +5,6 @@
 - [`index.html`](./code/index.html)
 - [`style.css`](./code/style.css)
 
-## Notes
-
-- [`viva.md`](./viva.md) — Viva questions, answers, and observations
 
 ## Output
 
