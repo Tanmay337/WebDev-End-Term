@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form - Tanmay Gupta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="form-card">
+        <h1>Tech Workshop Registration</h1>
+        <p class="subtitle">HTML5 Form with Built-in Validation &amp; Multiple Input Types</p>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="e.g. Tanmay Gupta" minlength="3" required>
+
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="student@university.edu" required>
+
+                <label for="password">Create Password * (min 8 chars)</label>
+                <input type="password" id="password" name="password" minlength="8" placeholder="Enter secure password" required>
+
+                <div class="row">
+                    <div>
+                        <label for="phone">Phone (10 digits) *</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="9876543210" required>
+                    </div>
+                    <div>
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic &amp; Track Preferences</legend>
+
+                <div class="row">
+                    <div>
+                        <label for="semester">Semester (1 to 8)</label>
+                        <input type="number" id="semester" name="semester" min="1" max="8" value="1" required>
+                    </div>
+                    <div>
+                        <label for="track">Workshop Track *</label>
+                        <select id="track" name="track" required>
+                            <option value="">-- Select Track --</option>
+                            <option value="web">Frontend Web Development</option>
+                            <option value="ai">Applied AI &amp; ML</option>
+                            <option value="cloud">Cloud &amp; DevOps</option>
+                        </select>
+                    </div>
+                </div>
+
+                <p class="group-label">Experience Level *</p>
+                <div class="inline-group">
+                    <label><input type="radio" name="level" value="beginner" checked> Beginner</label>
+                    <label><input type="radio" name="level" value="intermediate"> Intermediate</label>
+                    <label><input type="radio" name="level" value="advanced"> Advanced</label>
+                </div>
+
+                <p class="group-label">Skills Interested In</p>
+                <div class="inline-group">
+                    <label><input type="checkbox" name="skills" value="html" checked> HTML5</label>
+                    <label><input type="checkbox" name="skills" value="css" checked> CSS3</label>
+                    <label><input type="checkbox" name="skills" value="js"> JavaScript</label>
+                    <label><input type="checkbox" name="skills" value="git"> Git &amp; GitHub</label>
+                </div>
+
+                <label for="confidence">Coding Confidence (1&ndash;10)</label>
+                <input type="range" id="confidence" name="confidence" min="1" max="10" value="7">
+
+                <label for="bio">Short Goal for This Workshop</label>
+                <textarea id="bio" name="bio" rows="3" maxlength="200" placeholder="What do you want to build?"></textarea>
+            </fieldset>
+
+            <label class="terms">
+                <input type="checkbox" name="terms" required>
+                I confirm that the details entered above are accurate. *
+            </label>
+
+            <div class="actions">
+                <button type="submit" class="btn-primary">Submit Registration</button>
+                <button type="reset" class="btn-secondary">Reset</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

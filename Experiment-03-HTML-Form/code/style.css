@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    color: #1e293b;
+    padding: 28px 16px;
+}
+
+.form-card {
+    max-width: 640px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(30, 58, 138, 0.08);
+}
+
+h1 {
+    color: #1e3a8a;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 0.92rem;
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 18px;
+}
+
+legend {
+    font-weight: bold;
+    color: #4f46e5;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 10px 0 5px;
+    color: #334155;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #4f46e5;
+    border-color: #4f46e5;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #4f46e5;
+}
+
+.row {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.row > div {
+    flex: 1 1 220px;
+}
+
+.group-label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 12px 0 6px;
+    color: #334155;
+}
+
+.inline-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.inline-group label,
+.terms {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+    margin: 4px 0;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background: #e2e8f0;
+    color: #334155;
+}

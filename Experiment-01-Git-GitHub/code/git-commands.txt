@@ -1,0 +1,18 @@
+# Experiment 1: Git & GitHub Setup Commands (Tanmay Gupta)
+
+git --version
+git config --global user.name "Tanmay Gupta"
+git config --global user.email "tanmaygupta337@gmail.com"
+
+mkdir exp1-git-github
+cd exp1-git-github
+
+git init
+git status
+git add index.html
+git commit -m "Initial commit: add first web page"
+
+git branch -M main
+git remote add origin <your-github-repository-url>
+git push -u origin main
+git log --oneline
