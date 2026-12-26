@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanmay LocalStorage Suite</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        const savedTheme = localStorage.getItem("tanmay-theme:v1");
+        if (savedTheme) {
+            document.documentElement.dataset.theme = savedTheme;
+        }
+    </script>
+</head>
+<body>
+    <header class="top">
+        <h1>Tanmay's Persistent App Suite</h1>
+        <button id="theme-btn">Toggle Theme</button>
+    </header>
+
+    <main class="suite">
+        <section class="box">
+            <h2>Saved To-Do (2-Tab Sync)</h2>
+            <form id="todo-form" class="row">
+                <input id="todo-inp" required placeholder="Add persistent task">
+                <button type="submit">Add</button>
+            </form>
+            <ul id="todo-list"></ul>
+        </section>
+
+        <section class="box">
+            <h2>Saved Quiz Leaderboard</h2>
+            <form id="score-form" class="row">
+                <input id="p-name" placeholder="Player name" required>
+                <input id="p-score" type="number" placeholder="Score" required>
+                <button type="submit">Save</button>
+            </form>
+            <ol id="lb-list"></ol>
+            <button id="reset-lb" class="danger">Reset leaderboard</button>
+        </section>
+
+        <section class="box">
+            <h2>Cached Weather (10 min TTL)</h2>
+            <form id="w-form" class="row">
+                <input id="w-city" value="Jaipur" placeholder="City" required>
+                <button type="submit">Check</button>
+            </form>
+            <p id="w-out"></p>
+            <small id="cache-hits">Network requests saved: 0</small>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

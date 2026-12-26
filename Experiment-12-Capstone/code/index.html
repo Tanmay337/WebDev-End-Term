@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseTask AI - Tanmay Capstone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <h1>PulseTask AI - Tanmay</h1>
+        <p>Manage daily tasks with an embedded serverless AI helper.</p>
+        <form id="task-form" class="row">
+            <input id="task-inp" required placeholder="Add a new task...">
+            <button type="submit">Add</button>
+        </form>
+        <ul id="task-list"></ul>
+    </main>
+
+    <button id="chat-fab" class="chat-fab" aria-label="Open AI helper">AI</button>
+
+    <aside id="chat-panel" class="chat-panel">
+        <div class="chat-head">
+            <strong>Task Helper AI</strong>
+            <button id="clear-chat" type="button">Clear</button>
+        </div>
+        <div id="chat-msgs" class="chat-msgs"></div>
+        <form id="chat-form" class="chat-form">
+            <input id="chat-input" type="text" placeholder="Ask something..." maxlength="500" required>
+            <button id="chat-send" type="submit">Send</button>
+        </form>
+    </aside>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanmay Tasks & Sticky Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="todo-card">
+        <h1>Tanmay's Tasks</h1>
+        <form id="todo-form">
+            <input id="todo-input" type="text" placeholder="What needs doing?" required>
+            <button type="submit">Add</button>
+        </form>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="done">Done</button>
+        </div>
+
+        <ul id="todo-list"></ul>
+
+        <div class="todo-foot">
+            <span id="tasks-left">0 tasks left</span>
+            <button id="clear-done" type="button">Clear completed</button>
+        </div>
+    </section>
+
+    <section class="board-wrap">
+        <div class="board-bar">
+            <h2>Sticky Notes Board</h2>
+            <button id="add-note" type="button">+ New note</button>
+        </div>
+        <div id="board" class="board"></div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

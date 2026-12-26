@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #0f172a;
+    padding: 24px;
+}
+
+.app {
+    max-width: 520px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+    margin: 14px 0;
+}
+
+input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #4f46e5;
+    color: #fff;
+    cursor: pointer;
+}
+
+#task-list {
+    list-style: none;
+}
+
+#task-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.chat-fab {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    font-weight: bold;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.chat-panel {
+    position: fixed;
+    bottom: 84px;
+    right: 20px;
+    width: min(340px, 92vw);
+    height: 380px;
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+}
+
+.chat-head {
+    padding: 10px 14px;
+    background: #4f46e5;
+    color: #fff;
+    border-radius: 12px 12px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-head button {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 8px;
+    font-size: 0.8rem;
+}
+
+.chat-msgs {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.msg {
+    max-width: 82%;
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.msg.user {
+    align-self: flex-end;
+    background: #4f46e5;
+    color: #fff;
+}
+
+.msg.bot {
+    align-self: flex-start;
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+.chat-form {
+    display: flex;
+    gap: 6px;
+    padding: 10px;
+    border-top: 1px solid #e2e8f0;
+}

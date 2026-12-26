@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanmay PokeDex & Weather API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grid-two">
+        <section class="panel">
+            <h1>PokeDex Browser</h1>
+            <form id="poke-form" class="row">
+                <input id="poke-input" type="text" value="pikachu" placeholder="Search Pokemon">
+                <button type="submit">Search</button>
+            </form>
+            <div id="poke-spinner" class="spinner hidden"></div>
+            <p id="poke-err" class="err hidden"></p>
+            <div id="poke-card" class="poke-card hidden"></div>
+            <div class="pager">
+                <button id="prev-btn" disabled>Previous</button>
+                <span id="page-label">Page 1</span>
+                <button id="next-btn">Next</button>
+            </div>
+            <div id="poke-grid" class="poke-grid"></div>
+        </section>
+
+        <section class="panel">
+            <h1>Weather Search</h1>
+            <form id="weather-form" class="row">
+                <input id="city-input" type="text" value="Jaipur" placeholder="Enter city">
+                <button type="submit">Search</button>
+            </form>
+            <div id="w-spinner" class="spinner hidden"></div>
+            <p id="w-err" class="err hidden"></p>
+            <div id="w-result" class="hidden">
+                <h2 id="w-city"></h2>
+                <p id="w-now" class="temp"></p>
+                <p id="w-desc"></p>
+                <div id="w-forecast" class="forecast"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    padding: 24px;
+    color: #0f172a;
+}
+
+.quiz-layout {
+    max-width: 920px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+}
+
+.quiz-app,
+.side-panel {
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.hidden {
+    display: none !important;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.bar-track {
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 99px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+#timer-bar {
+    height: 100%;
+    width: 100%;
+    background: #4f46e5;
+    transition: width 0.25s linear;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.opt-btn {
+    text-align: left;
+    padding: 10px 14px;
+    border: 2px solid #cbd5e1;
+    background: #fff;
+    color: #0f172a;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.opt-btn.correct {
+    background: #dcfce7;
+    border-color: #16a34a;
+}
+
+.opt-btn.wrong {
+    background: #fee2e2;
+    border-color: #dc2626;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: #fff;
+    cursor: pointer;
+}
+
+.save-row {
+    display: flex;
+    gap: 6px;
+    margin: 12px 0;
+}
+
+.save-row input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.emoji-panel {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.emoji-tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.emoji-tabs button {
+    background: #e2e8f0;
+    color: #334155;
+    padding: 4px 10px;
+}
+
+.emoji-tabs button.active {
+    background: #4f46e5;
+    color: #fff;
+}
+
+#emoji-search {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.emoji-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.emoji-item {
+    background: #f8fafc;
+    color: #0f172a;
+    font-size: 1.2rem;
+    padding: 4px 8px;
+}
+
+#leaderboard {
+    list-style: none;
+    margin: 10px 0 14px;
+}
+
+#leaderboard li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#leaderboard li.me {
+    background: #e0e7ff;
+    font-weight: bold;
+    border-radius: 6px;
+}

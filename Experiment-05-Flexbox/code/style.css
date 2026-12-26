@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #4f46e5;
+    text-decoration: none;
+    margin-right: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+.nav-links a.active-link {
+    color: #4f46e5;
+    font-weight: bold;
+}
+
+.signup-btn,
+.cta-btn {
+    background: #4f46e5;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 999px;
+}
+
+.hero {
+    min-height: 60vh;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+}
+
+.gallery-hero {
+    padding: 42px 20px;
+    background: linear-gradient(135deg, #eef2ff, #dbeafe);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.cards,
+.gallery-grid {
+    flex: 1;
+    max-width: 1080px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 32px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.card,
+.gallery-item {
+    flex: 1 1 280px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    padding: 18px;
+    gap: 10px;
+}
+
+.card a {
+    margin-top: auto;
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.thumb {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.t1 { background: linear-gradient(135deg, #4f46e5, #6366f1); }
+.t2 { background: linear-gradient(135deg, #0284c7, #38bdf8); }
+.t3 { background: linear-gradient(135deg, #0f766e, #2dd4bf); }
+.t4 { background: linear-gradient(135deg, #7c3aed, #a78bfa); }
+.t5 { background: linear-gradient(135deg, #2563eb, #60a5fa); }
+.t6 { background: linear-gradient(135deg, #1e293b, #475569); }
+
+.caption {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.caption h2 {
+    font-size: 1.05rem;
+    color: #1e293b;
+}
+
+.caption p {
+    font-size: 0.92rem;
+    color: #555;
+    line-height: 1.45;
+}
+
+footer {
+    background: #1e293b;
+    color: #fff;
+    text-align: center;
+    padding: 14px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        padding-top: 8px;
+    }
+}

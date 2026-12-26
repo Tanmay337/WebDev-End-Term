@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanmay WebDev Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="quiz-layout">
+        <section class="quiz-app">
+            <div id="start-screen" class="screen hidden">
+                <h1>Tanmay's WebDev Quiz</h1>
+                <p>8 questions | 15 seconds each | Keys 1-4 supported</p>
+                <button id="start-btn">Start Quiz</button>
+            </div>
+
+            <div id="quiz-screen" class="screen">
+                <div class="meta">
+                    <span id="q-count">Q1/8</span>
+                    <span id="timer-text">Time left: 15s</span>
+                </div>
+                <div class="bar-track">
+                    <div id="timer-bar"></div>
+                </div>
+                <h2 id="q-text"></h2>
+                <div id="options" class="options"></div>
+                <p id="score-live">Score: 0</p>
+            </div>
+
+            <div id="result-screen" class="screen hidden">
+                <h2>Quiz Complete!</h2>
+                <p id="final-score"></p>
+                <button id="play-again" type="button">Play Again</button>
+            </div>
+        </section>
+
+        <aside class="side-panel">
+            <h3>Top 5 Leaderboard</h3>
+            <ol id="leaderboard"></ol>
+
+            <div class="save-row">
+                <input id="player-name" type="text" value="Tanmay">
+                <button id="emoji-toggle" type="button">Emoji</button>
+                <button id="save-score" type="button">Save</button>
+            </div>
+
+            <div id="emoji-panel" class="emoji-panel">
+                <div class="emoji-tabs">
+                    <button data-cat="Faces" class="active">Faces</button>
+                    <button data-cat="Animals">Animals</button>
+                    <button data-cat="Food">Food</button>
+                </div>
+                <input id="emoji-search" type="text" placeholder="Search emoji...">
+                <div id="emoji-grid" class="emoji-grid"></div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
